@@ -81,7 +81,3 @@ Do not assume these components have been ruled out.
 4. How should the reported `0x00000116` and LiveKernelEvent 193 records be interpreted in this context?
 
 Please suggest tests that isolate one component at a time. The goal is to identify the root cause rather than replace parts at random.
-
-## Privacy note
-
-Before adding evidence, remove or obscure personal information such as Windows usernames, email addresses, device serial numbers, product keys, Wi-Fi names, public IP addresses, and private file paths. Raw memory dumps may contain sensitive information; review them before sharing publicly.
